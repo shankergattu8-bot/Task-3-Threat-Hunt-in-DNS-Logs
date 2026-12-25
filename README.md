@@ -2,3 +2,4 @@
 To find IOC's and weakness of network 
 step1: about DNA is stands for domain name system which useful to convert domain name like GitHub.com into ip address 
 step2:observe logs from log file like Run starter/first_look.py.
+file assets.csv gives information about device
